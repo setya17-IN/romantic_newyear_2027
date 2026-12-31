@@ -27,7 +27,7 @@ nav{position:absolute;bottom:26px;left:0;right:0;display:flex;gap:10px;justify-c
 @keyframes walk{from{transform:translateX(-220px)}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;animation-delay:0s!important}}
 
-.figs{fill:#090410;stroke:#090410;stroke-linecap:round}.figs circle,.figs path{filter:drop-shadow(0 0 1.5px #ff9fc4)}
+.figs{stroke-linecap:round;filter:drop-shadow(0 0 4px #ffd6e5aa)}
 .boy{animation:boy 14s linear both}.pair{animation:pair 14s linear both}.bq{animation:bq 14s ease-in-out both}
 .stand{animation:off 14s linear both}.sit{animation:on 14s linear both}.before{animation:off2 14s step-end both}.after{animation:on2 14s step-end both}.love{animation:love 14s both}
 .leg{transform-origin:0 -40px}.lb{animation:step .35s 12 alternate}.lg{animation:none}.boy .leg{animation:step .35s 12 alternate,step .35s 8.4s 6 alternate}.lg{animation:step .35s 8.4s 6 alternate}.leg.b{animation-direction:alternate-reverse}
